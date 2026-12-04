@@ -90,7 +90,7 @@ describe.each(zoneSlugs)('%s', slug => {
     const zone = hydrateZone(slug)
 
     for (const section of zone.sections) {
-      const original = raw.sections[section.key].items ?? []
+      const original = raw.sections[section.key]?.items ?? []
       const schema = section.definition.schema as z.ZodType
       section.items.forEach((item, index) => {
         expect(

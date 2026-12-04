@@ -21,7 +21,7 @@ function messagesFor(code: string): Messages {
 }
 
 function placeholders(message: string): string[] {
-  return [...message.matchAll(/\{(\w+)\}/g)].map(match => match[1]).sort()
+  return [...message.matchAll(/\{(\w+)\}/g)].map(match => match[1]!).sort()
 }
 
 function blankMessages(code: LocaleCode, messages: Messages): string[] {
