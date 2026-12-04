@@ -1,5 +1,10 @@
 [
   {
+    "version": "v3.1.0",
+    "date": "2026-12-03",
+    "description": "Updated to Nuxt 4."
+  },
+  {
     "version": "v3.0.1",
     "date": "2026-10-12",
     "description": "Fixed every click on a freshly loaded map opening the same marker until the map was zoomed."
