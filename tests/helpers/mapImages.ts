@@ -16,7 +16,7 @@ export function mapImageSize(slug: string): { width: number; height: number } {
   let at = 2
   while (at + 9 < bytes.length) {
     if (bytes[at] !== 0xff) throw new Error(`${slug}.jpg breaks at byte ${at}`)
-    const marker = bytes[at + 1]
+    const marker = bytes.readUInt8(at + 1)
     if (FRAME_MARKERS.has(marker)) {
       return { height: bytes.readUInt16BE(at + 5), width: bytes.readUInt16BE(at + 7) }
     }
